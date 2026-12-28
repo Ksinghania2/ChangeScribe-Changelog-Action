@@ -35,3 +35,11 @@ jobs:
 
 ## Author
 Learning project
+
+<!-- changescribe:start -->
+## Recent changes
+
+## [Unreleased] - 2026-12-28
+
+_No user-facing changes this period._
+<!-- changescribe:end -->

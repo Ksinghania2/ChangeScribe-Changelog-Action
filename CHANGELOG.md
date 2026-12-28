@@ -2,6 +2,10 @@
 
 All notable changes to this project are documented here.
 
+## [Unreleased] - 2026-12-28
+
+_No user-facing changes this period._
+
 ## [1.1.0] - 2026-10-28
 
 ### Added
